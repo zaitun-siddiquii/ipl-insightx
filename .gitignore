@@ -1,0 +1,21 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Streamlit secrets (NEVER commit credentials)
+.streamlit/secrets.toml
+
+# Large data files
+data/raw/
+data/processed/
+
+# ML models (optional — can commit if small)
+# ml_models/
+
+# IDE
+.vscode/
+.idea/
+*.DS_Store
